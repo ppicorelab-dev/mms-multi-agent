@@ -1,0 +1,8 @@
+name: 이런 기능이 있으면 좋겠어요 (건의)
+description: 바라는 기능이나 고쳤으면 하는 것을 알려 주세요
+title: "[건의] "
+labels: [건의]
+body:
+  - {"type":"markdown","attributes":{"value":"**누구나 보는 글입니다. 비밀번호 · 열쇠 · 개인 정보 · 대화 내용은 적지 마세요.**"}}
+  - {"type":"textarea","id":"want","attributes":{"label":"어떤 것이 있으면 좋겠나요?"},"validations":{"required":true}}
+  - {"type":"textarea","id":"why","attributes":{"label":"왜 필요한가요? (선택)"},"validations":{"required":false}}

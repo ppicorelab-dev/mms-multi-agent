@@ -1,0 +1,10 @@
+name: 안 돼요 (문제)
+description: 되지 않거나 이상한 것을 알려 주세요
+title: "[문제] "
+labels: [문제]
+body:
+  - {"type":"markdown","attributes":{"value":"**누구나 보는 글입니다. 비밀번호 · 열쇠 · 개인 정보 · 대화 내용은 적지 마세요.**"}}
+  - {"type":"textarea","id":"doing","attributes":{"label":"무엇을 하다가 그랬나요?","placeholder":"예: 설치 파일을 두 번 눌렀더니…"},"validations":{"required":true}}
+  - {"type":"textarea","id":"msg","attributes":{"label":"화면에 뜬 말이 있으면 그대로 적어 주세요 (비밀번호 · 열쇠 · 개인 정보가 보이면 가리고 적어 주세요)"},"validations":{"required":false}}
+  - {"type":"input","id":"win","attributes":{"label":"윈도우 버전","placeholder":"예: 윈도우 11"},"validations":{"required":false}}
+  - {"type":"input","id":"ver","attributes":{"label":"MMS 버전","placeholder":"예: 1.0.0"},"validations":{"required":false}}

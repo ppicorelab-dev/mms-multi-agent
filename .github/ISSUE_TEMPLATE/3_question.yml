@@ -1,0 +1,8 @@
+name: 물어볼 것 (문의)
+description: 궁금한 것을 물어봐 주세요
+title: "[문의] "
+labels: [문의]
+body:
+  - {"type":"markdown","attributes":{"value":"**누구나 보는 글입니다. 비밀번호 · 열쇠 · 개인 정보 · 대화 내용은 적지 마세요.**"}}
+  - {"type":"textarea","id":"q","attributes":{"label":"무엇이 궁금한가요?"},"validations":{"required":true}}
+  - {"type":"input","id":"ver","attributes":{"label":"MMS 버전 (선택)","placeholder":"예: 1.0.0"},"validations":{"required":false}}
