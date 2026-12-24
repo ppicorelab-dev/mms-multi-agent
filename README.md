@@ -15,9 +15,7 @@ AI 팀장에게 한마디 하면, 팀장이 AI 직원들에게 일을 나눠 줍
 
 ## 받기
 
-**[⬇ 윈도우용 받기](https://github.com/ppicorelab-dev/mms-multi-agent/releases/download/v1.0.0/MMS-Setup-1.0.0.exe)** (약 123MB)
-
-모든 판은 [Releases](https://github.com/ppicorelab-dev/mms-multi-agent/releases) 에서도 받을 수 있습니다.
+**승인받은 분만 내려받으실 수 있습니다.** 사용 신청을 받는 자리를 준비하고 있습니다. 준비되면 [소개 페이지](https://sermonstories.com/mms/)에서 신청하실 수 있습니다.
 
 ## 필요한 것
 
